@@ -1,0 +1,7 @@
+#!/bin/bash
+# github.sh — allow GitHub for git push/pull and gh CLI
+DOMAINS+=(
+    "github.com"
+    "api.github.com"
+    "ssh.github.com"
+)

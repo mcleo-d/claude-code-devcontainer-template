@@ -1,0 +1,7 @@
+#!/bin/bash
+# docker-hub.sh — allow Docker Hub for pulling container images
+DOMAINS+=(
+    "registry-1.docker.io"
+    "auth.docker.io"
+    "production.cloudflare.docker.com"
+)

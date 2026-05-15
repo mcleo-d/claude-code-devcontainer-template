@@ -1,0 +1,6 @@
+#!/bin/bash
+# pypi.sh — allow PyPI for pip install
+DOMAINS+=(
+    "pypi.org"
+    "files.pythonhosted.org"
+)
